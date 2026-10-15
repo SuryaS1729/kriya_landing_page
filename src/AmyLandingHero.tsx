@@ -7,7 +7,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { RoughNotation } from "react-rough-notation";
 import DownloadButtons from "@/components/DownloadButtons";
 import { recoleta } from "@/fonts";
-import { ANDROID_URL, IOS_URL, LOGO_URL, X_PROFILE_URL } from "@/lib/constants";
+import { ANDROID_URL, IOS_URL, LOGO_URL } from "@/lib/constants";
 
 const container = {
   hidden: {},
@@ -167,7 +167,6 @@ export default function AmyLandingHero() {
             </div>
             <div className="flex flex-col items-center gap-6 md:flex-row">
               <div className="flex gap-6 text-sm">
-                <a href={X_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="text-gray-600 transition-colors hover:text-gray-800">Twitter</a>
                 <a href={ANDROID_URL} target="_blank" rel="noopener noreferrer" className="text-gray-600 transition-colors hover:text-gray-800">Android</a>
                 <a href={IOS_URL} target="_blank" rel="noopener noreferrer" className="text-gray-600 transition-colors hover:text-gray-800">iOS</a>
                 <Link href="/donate" className="text-gray-600 transition-colors hover:text-gray-800">Donate</Link>
