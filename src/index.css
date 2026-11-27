@@ -3,8 +3,97 @@
 @theme {
   --font-sans: "Inter", "Inter Fallback", sans-serif;
   --font-instrument: "Instrument Serif", "Instrument Serif Fallback", serif;
+}
+
+/* `inline` so utilities reference the next/font variables directly. Those are
+   set by classes on <body>, so a plain @theme token (resolved at :root) would
+   see them as undefined and silently fall back to the inherited font. */
+@theme inline {
   --font-recoleta: var(--font-recoleta-family), serif;
   --font-space-mono: var(--font-space-mono-family), monospace;
+  --font-alegreya: var(--font-alegreya-family), serif;
+  --font-source-serif: var(--font-source-serif-family), serif;
+  --font-kalam: var(--font-kalam-family), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* The "Begin the Journey" shimmer from the app's welcome screen: a faint
+   skewed band sweeping across the button, then a pause. */
+@keyframes kriya-shimmer {
+  0% {
+    transform: translateX(-160%) skewX(-15deg);
+  }
+  45%,
+  100% {
+    transform: translateX(420%) skewX(-15deg);
+  }
+}
+
+.kriya-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.kriya-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 35%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0)
+  );
+  transform: translateX(-160%) skewX(-15deg);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .kriya-shimmer::after {
+    animation: kriya-shimmer 3.7s linear 1s infinite;
+  }
+}
+
+/* The chevrons bounce under the welcome title. */
+@keyframes kriya-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .kriya-bob {
+    animation: kriya-bob 1.4s ease-in-out infinite alternate;
+  }
+}
+
+/* Shloka text cross-fade in the app replica. */
+@keyframes kriya-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .kriya-fade-in {
+    animation: kriya-fade-in 0.5s ease-out both;
+  }
 }
 
 @keyframes hero-video-enter-x {

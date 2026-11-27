@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Inter, Space_Mono } from "next/font/google";
-import { recoleta } from "../src/fonts";
+import { alegreya, kalam, recoleta, sourceSerif } from "../src/fonts";
 import { SITE_URL } from "@/lib/constants";
 import "../src/index.css";
 
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${instrumentSerif.variable} ${spaceMono.variable} ${recoleta.variable}`}>{children}</body>
+      <body className={`${inter.variable} ${instrumentSerif.variable} ${spaceMono.variable} ${recoleta.variable} ${alegreya.variable} ${sourceSerif.variable} ${kalam.variable}`}>{children}</body>
     </html>
   );
 }

@@ -101,7 +101,7 @@ Legend: `[x]` done · `[ ]` pending · `[~]` reviewed and deliberately left unch
 - [x] **Merge the duplicated effects.** Two effects both set `showAnnotation`; the second's first
       line was a redundant duplicate of the first's early-return branch. Now one effect.
 - [x] **Fix the hardcoded copyright year.** Was `&copy; 2025`; now `new Date().getFullYear()`.
-- [ ] **Add `/download` to `app/sitemap.ts`.** It's a real, linked route (the QR encodes it) but
+- [x] **Add `/download` to `app/sitemap.ts`.** (Done, along with `/donate`.) It's a real, linked route (the QR encodes it) but
       is missing from the sitemap. Left open deliberately — low impact, since Google discovers it
       through the internal link from the home page.
 - [x] **Stop shipping `localhost` URLs to production.** `app/robots.ts` and `app/sitemap.ts` each

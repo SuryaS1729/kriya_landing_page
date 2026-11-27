@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { recoleta } from "@/fonts";
+import StoreBadges from "@/components/StoreBadges";
 import { ANDROID_URL, IOS_URL, QR_CODE_URL } from "@/lib/constants";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -48,24 +49,7 @@ export default async function DownloadPage() {
           <span className="pointer-events-none absolute bottom-0 left-0 h-6 w-6 rounded-bl-md border-b-2 border-l-2 border-slate-400/30" aria-hidden="true" />
           <span className="pointer-events-none absolute bottom-0 right-0 h-6 w-6 rounded-br-md border-b-2 border-r-2 border-slate-400/30" aria-hidden="true" />
         </div>
-        <div className="mt-8 flex flex-col gap-3">
-          <a
-            href={IOS_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-lg border border-gray-200 px-6 py-3 text-sm font-semibold text-gray-800 transition-colors hover:bg-gray-50"
-          >
-            Download on the App Store
-          </a>
-          <a
-            href={ANDROID_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-lg border border-gray-200 px-6 py-3 text-sm font-semibold text-gray-800 transition-colors hover:bg-gray-50"
-          >
-            Get it on Google Play
-          </a>
-        </div>
+        <StoreBadges className="mt-8 justify-center" />
         <p className="mt-6 font-space-mono text-[11px] tracking-wide text-gray-500">
           free forever · offline · no signup · open source
         </p>
