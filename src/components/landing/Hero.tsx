@@ -44,6 +44,8 @@ export default function Hero() {
     <div className="relative w-full bg-cover bg-center bg-[url('/assets/9.webp')] md:bg-[url('/assets/6.webp')]">
       <div aria-hidden="true" className="absolute inset-0 hidden bg-white/30 md:block" />
       <div aria-hidden="true" className="absolute right-0 top-0 h-[45%] w-[85%] bg-gradient-to-bl from-white/70 via-white/35 to-transparent md:hidden" />
+      {/* Mirror wash on the left so the dark bird marks don't pull focus from the title. */}
+      <div aria-hidden="true" className="absolute left-0 top-0 h-[40%] w-[60%] bg-gradient-to-br from-white/75 via-white/40 to-transparent md:hidden" />
 
       <nav className="absolute inset-x-0 top-0 z-10 mx-auto flex max-w-[1100px] items-center justify-end gap-5 px-6 py-5 font-space-mono text-[12px] tracking-wide text-[#2b4971]/80">
         <a href="#how-it-works" className="hidden transition-colors hover:text-[#2b4971] sm:inline">
