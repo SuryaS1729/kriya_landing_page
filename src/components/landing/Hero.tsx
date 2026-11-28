@@ -97,7 +97,7 @@ export default function Hero() {
               </motion.div>
               <motion.p variants={item} className="mt-1 inline-flex items-center whitespace-nowrap rounded-full border border-[#4A6484]/15 px-3 py-1 text-center font-space-mono text-[10px] tracking-wide text-gray-600 sm:text-[11px]">
                 free forever · offline · no signup ·{" "}
-                <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="ml-1 underline decoration-[#F0B078] decoration-2 underline-offset-2 hover:text-cyan-800">
+                <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="ml-1 transition-colors hover:text-cyan-800">
                   open source
                 </a>
               </motion.p>
